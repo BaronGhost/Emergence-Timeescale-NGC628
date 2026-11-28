@@ -130,7 +130,7 @@ git clone https://github.com/BaronGhost/Emergence-Timescale-NGC628.git
 cd Emergence-Timescale-NGC628
 
 python3 -m venv venv
-source venv/bin/activate   
+.venv/Scripts/Activate.ps1   
 
 pip install -r requirements.txt
 
