@@ -127,7 +127,7 @@ Pa(F187N) and PAH(F335M) Flux Distribution
 Run the Bash
 ```bash
 git clone https://github.com/BaronGhost/Emergence-Timescale-NGC628.git
-cd Emergence-Timeescale-NGC628
+cd Emergence-Timescale-NGC628
 
 python3 -m venv venv
 source venv/bin/activate   
